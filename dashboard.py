@@ -18,8 +18,11 @@ st.set_page_config(page_title="Fraud Detection Dashboard", layout="wide")
 st.markdown("""
     <style>
     .stApp {
-        background-color: #0E1117;
         color: white;
+        background-color: #0E1117;
+    }
+    .stFormSubmitButton button {
+        color: #0E1117;
     }
     [data-testid="stSubheader"] {
         color: #38BDF8;
@@ -55,6 +58,11 @@ st.markdown("""
     .block-container {
         padding-top: 2rem;
         padding-bottom: 2rem;
+    }
+
+    .stNumberInput label,
+    .stSelectbox label {
+    color: white;
     }
     </style>
 """, unsafe_allow_html=True)
